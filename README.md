@@ -1,4 +1,4 @@
-# MiniShop — Challenge FS-04: Mini E-Commerce Application
+# Mini E-Commerce Application
 
 A simple full-stack e-commerce platform built with **React.js (Vite)**, **Node.js**, **Express.js**, and **MySQL**.
 
