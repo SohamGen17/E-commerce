@@ -1,0 +1,28 @@
+For backend and database setup, run the following commands:
+cd /d d:\E-commerce\server
+npm install express cors dotenv mysql2
+
+
+1.express  — web framework for building the REST API routes and middleware
+2.mysql2  — MySQL driver with Promise support for queries and transactions
+3.cors  — allows the React frontend to call the Express API from another port
+4.dotenv — loads database credentials and PORT from server/.env
+
+
+For frontend setup, run the following commands:
+cd /d d:\E-commerce\client
+npm install react react-dom react-router-dom
+npm install -D vite @vitejs/plugin-
+
+1.react  — core UI library
+2.react-dom  — renders React components into the browser DOM
+3.react-router-dom  — client-side routing between /, /cart, /checkout, and /admin
+
+4. vite  — fast dev server (with /api proxy) and production bundler
+5.@vitejs/plugin-react  — enables React JSX and fast refresh inside Vite
+
+
+#npm run dev  — starts the frontend dev server at http://localhost:5173
+#npm run build  — builds the frontend for production into client/dist
+#npm run dev  — starts the backend dev server at http://localhost:3000
+#npm run start  — starts the backend production server at http://localhost:3000
